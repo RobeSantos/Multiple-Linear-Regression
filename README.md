@@ -1,4 +1,4 @@
-### Project Summary
+# Project Summary
 
 This project aims to develop a Machine Learning model to predict the median value of owner-occupied homes in the Boston metropolitan area, USA, using the well-known Boston Housing dataset. The dataset contains multiple explanatory variables representing physical, socioeconomic, and environmental characteristics of residential properties.
 
